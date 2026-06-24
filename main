@@ -1,0 +1,49 @@
+import random
+3 - quotes
+4
+("Believe you can and you're halfway there.", "Theodore Roosevelt").
+("Success is not final, failure is not fatal.", "Winston Churchill").
+("Dream big and dare to fail.",
+"Norman Vaughan").
+("The future depends on what you do today.",
+"Mahatma Gandhi").
+("Stay hungry, stay foolish.", "Steve Jobs")
+]
+10
+12
+13
+14
+15
+16
+17
+18-
+19
+11 - while True:
+quote, i
+author = random.choice(quotes)
+print("InQuote:")
+print(f' "{quote}"')
+print(f"- {author}")
+choice = input("InPress Enter for a new quote or type 'exit' to quit: ")
+if choice. lower() == "exit":
+break
+Q
+8
+Wed 24 Jun 10:09PM
+I'M A UNICORN
+Screenshot
+2026-0....27.48PM
+Output
+Quote:
+"The future depends on what you do today."
+- Mahatma Gandhi
+I
+Press Enter for a new quote or type 'exit' to quit: new quote
+java program
+CLEARNQUESEA
+Clear
+JS
+TS
+-GO
+BH-
+Volume
